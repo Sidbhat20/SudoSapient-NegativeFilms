@@ -1,0 +1,331 @@
+/* shared responsive overrides (phones portrait/landscape + tablets) */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+}
+
+@media (max-width: 1180px) {
+  .about-callout { width: 72%; }
+  .about-copy .container .about-copy-info,
+  .culture-about .culture-about-copy,
+  .film-hero .container .film-hero-copy .film-hero-description,
+  .contact-copy .contact-copy-main { width: 80%; }
+  .banner .banner-content .container .banner-copy { width: 68%; }
+  .page.work .slider-content { width: 62%; }
+  .page.work .slide-description { width: 70%; }
+  .nav-overlay .nav-items { width: 58%; }
+  .nav-overlay .nav-footer .container { flex-wrap: wrap; row-gap: 1rem; }
+}
+
+@media (max-width: 1000px) {
+  .hero,
+  .culture-hero,
+  .film-hero,
+  .page.work,
+  .page.work .slider,
+  .spotlight,
+  .clients,
+  .contact-copy,
+  footer { min-height: 100svh; height: auto; }
+
+  .hero .hero-content,
+  .contact-copy { padding-top: 4.5rem; padding-bottom: 1rem; }
+
+  .hero .hero-content .hero-footer .container,
+  .culture-hero .culture-hero-footer .container,
+  .page.work .slide-footer .container,
+  .contact-copy .contact-copy-footer .container { flex-wrap: wrap; row-gap: 0.5rem; }
+
+  .page.work .slider-content { top: 54%; gap: 1.25rem; }
+  .page.work .slide-description { gap: 1rem; }
+  .spotlight .spotlight-container { width: calc(100vw - 2rem); }
+  .spotlight .spotlight-container .spotlight-gallery,
+  .spotlight .spotlight-gallery .spotlight-gallery-item { height: 300px; }
+  .spotlight .spotlight-gallery .spotlight-gallery-item img { width: 300px; }
+  .contact-copy { align-items: stretch; }
+  .contact-copy .contact-copy-main { margin: auto 0; }
+  .contact-copy .contact-copy-footer { position: static; margin-top: 1rem; }
+  .contact-copy .contact-copy-footer .container { align-items: flex-start; }
+  .footer-row.meta .footer-meta-row,
+  .nav-overlay .nav-footer .container { gap: 1rem; }
+}
+
+@media (max-width: 767px) {
+  .about-callout { width: 92%; padding-top: 5rem; }
+  .about-copy .container { gap: 2rem; }
+  .about-copy .container .about-copy-info,
+  .banner .banner-content .container .banner-copy,
+  .culture-about .culture-about-copy,
+  .film-hero .container .film-hero-copy .film-hero-description,
+  .contact-copy .contact-copy-main,
+  .page.work .slide-description { width: 100%; }
+  .banner { height: auto; min-height: 110svh; }
+  .clients { height: auto; min-height: 100svh; padding: 4rem 0; }
+  .spotlight { min-height: 90svh; }
+  .spotlight .spotlight-container .spotlight-gallery,
+  .spotlight .spotlight-gallery .spotlight-gallery-item { height: 240px; }
+  .spotlight .spotlight-gallery .spotlight-gallery-item img { width: 240px; }
+  .page.work .slider-content { top: 52%; }
+  .film-hero .container .film-hero-copy { padding-bottom: 2rem; }
+  .film-hero .container .film-hero-copy .film-hero-description { gap: 1.5rem; margin-top: 0; }
+  .footer-row.meta .footer-meta-row:nth-child(2) { gap: 1rem; align-items: center; }
+}
+
+@media (max-width: 1000px) and (orientation: landscape), (max-height: 540px) {
+  h1 { font-size: clamp(3rem, 9vw, 6rem); }
+  h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
+  h3 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+  h4 { font-size: clamp(1.125rem, 3vw, 2rem); }
+  a, p { font-size: clamp(0.85rem, 2vw, 1rem); }
+  .overlay { padding: 1rem; gap: 1rem; }
+  .image-grid { width: min(60vw, 320px); gap: 0.5rem; }
+  .image-grid .grid-row { gap: 0.5rem; }
+  .nav-overlay .nav-items { top: 42%; left: 1rem; right: 1rem; width: auto; }
+  .nav-overlay .nav-items .nav-item a { font-size: min(10vw, 3rem); line-height: 0.95; }
+  .hero,
+  .culture-hero,
+  .film-hero,
+  .page.work,
+  .page.work .slider,
+  .contact-copy,
+  footer,
+  .clients,
+  .spotlight { min-height: 100svh; height: auto; }
+  .hero .hero-content,
+  .contact-copy { padding-top: 3.75rem; }
+  .page.work .slider-content { top: 50%; gap: 0.75rem; }
+  .film-hero .container .film-hero-copy { padding-bottom: 1rem; }
+  .film-hero .container .film-hero-copy .film-hero-description { gap: 0.75rem; }
+  .contact-copy .contact-copy-main { gap: 0.75rem; }
+  .contact-copy .contact-copy-footer { margin-top: 0.5rem; }
+  .clients .container { gap: 1.5rem; }
+  .footer-row.form .container { gap: 1rem; padding: 1rem; }
+  .footer-row.meta .container { gap: 1.5rem; }
+  .footer-row.meta .footer-meta-row { padding-top: 1rem; }
+}
+
+/* iPhone portrait (390x844 class) */
+@media (max-width: 430px) and (orientation: portrait) {
+  nav .container,
+  .hero .hero-content .hero-footer .container,
+  .culture-hero .culture-hero-footer .container,
+  .contact-copy .contact-copy-footer .container,
+  .page.work .slide-footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .nav-overlay .nav-items .nav-item a {
+    font-size: 13vw;
+  }
+
+  .nav-overlay .nav-footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero .hero-content .hero-header h2,
+  .banner .banner-content .container h2 {
+    font-size: clamp(2rem, 10vw, 2.75rem);
+    line-height: 0.95;
+  }
+
+  .page.work .slider-content {
+    width: calc(100% - 1rem);
+    top: 51%;
+  }
+
+  .page.work .slide-title h1 {
+    font-size: clamp(2.1rem, 9vw, 3rem);
+  }
+
+  .film-hero .container .film-hero-copy .pixelated-text h1 {
+    font-size: 18vw;
+    padding-bottom: 3rem;
+  }
+
+  .film-hero .container .film-hero-copy .film-hero-description {
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .contact-copy .contact-copy-main {
+    gap: 1rem;
+  }
+
+  .contact-copy h4 {
+    font-size: clamp(1.1rem, 5.4vw, 1.55rem);
+  }
+
+  .footer-row.meta .footer-meta-row:nth-child(2) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* iPhone landscape (844x390 class / short landscape phones) */
+@media (max-height: 430px) and (orientation: landscape) {
+  nav .container {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .nav-overlay .nav-items {
+    top: 40%;
+  }
+
+  .nav-overlay .nav-items .nav-item a {
+    font-size: min(8vw, 2.6rem);
+  }
+
+  .hero .hero-content .hero-header h2,
+  .banner .banner-content .container h2 {
+    font-size: clamp(1.75rem, 4.5vw, 2.5rem);
+  }
+
+  .page.work .slider-content {
+    width: 70%;
+    top: 50%;
+  }
+
+  .page.work .slide-title h1 {
+    font-size: clamp(2.2rem, 5vw, 3rem);
+  }
+
+  .page.work .slide-description {
+    width: 85%;
+    gap: 0.6rem;
+  }
+
+  .film-hero .container .film-hero-copy .pixelated-text h1 {
+    font-size: 12vw;
+    padding: 0 0 1.5rem 0;
+  }
+
+  .film-hero .container .film-hero-copy .film-hero-description {
+    width: 82%;
+    gap: 0.6rem;
+  }
+
+  .contact-copy {
+    padding-top: 3rem;
+  }
+
+  .contact-copy .contact-copy-main {
+    width: 88%;
+    gap: 0.5rem;
+  }
+
+  .contact-copy h4 {
+    font-size: clamp(0.95rem, 2.2vw, 1.25rem);
+  }
+
+  .footer-name h3 {
+    font-size: clamp(2.2rem, 4vw, 3.25rem);
+  }
+}
+
+/* iPad portrait (768x1024 class) */
+@media (min-width: 768px) and (max-width: 834px) and (orientation: portrait) {
+  .hero .hero-content .hero-header {
+    width: 92%;
+  }
+
+  .about-callout {
+    width: 82%;
+  }
+
+  .about-copy .container h3 {
+    width: 90%;
+  }
+
+  .about-copy .container .about-copy-info,
+  .culture-about .culture-about-copy,
+  .film-hero .container .film-hero-copy .film-hero-description {
+    width: 86%;
+  }
+
+  .banner {
+    min-height: 120svh;
+  }
+
+  .banner .banner-content .container .banner-copy {
+    width: 78%;
+  }
+
+  .page.work .slider-content {
+    width: 78%;
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    align-items: center;
+  }
+
+  .page.work .slide-description {
+    width: 82%;
+  }
+
+  .page.work .slide-link a {
+    margin: 0 auto;
+  }
+
+  .contact-copy .contact-copy-main {
+    width: 86%;
+  }
+}
+
+/* iPad landscape (1024x768 class) */
+@media (min-width: 1000px) and (max-width: 1180px) and (orientation: landscape) {
+  .nav-overlay .nav-items {
+    width: 62%;
+  }
+
+  .hero .hero-content .hero-header {
+    width: 88%;
+  }
+
+  .about-copy .container .about-copy-info,
+  .culture-about .culture-about-copy,
+  .banner .banner-content .container .banner-copy {
+    width: 72%;
+  }
+
+  .banner {
+    min-height: 130svh;
+  }
+
+  .clients {
+    min-height: 105svh;
+  }
+
+  .spotlight .spotlight-container .spotlight-gallery,
+  .spotlight .spotlight-gallery .spotlight-gallery-item {
+    height: 320px;
+  }
+
+  .spotlight .spotlight-gallery .spotlight-gallery-item img {
+    width: 320px;
+  }
+
+  .page.work .slider-content {
+    width: 62%;
+  }
+
+  .page.work .slide-description {
+    width: 72%;
+  }
+
+  .contact-copy .contact-copy-main {
+    width: 78%;
+  }
+}

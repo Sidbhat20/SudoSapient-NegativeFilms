@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+
+negative-films/node_modules/
+negative-films/dist/
+negative-films/.DS_Store
+
